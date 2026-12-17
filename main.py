@@ -1,6 +1,6 @@
 import os
 
-ENTRY = """Midnight Tomato-Butter Beans & Jammy Egg on Toast (serves 1, 10 min, 1 pan)
+ENTRY = """Midnight Tomato-Butter Beans & Jammy Egg Toast (1, 10 min, 1 pan)
 Need: 1 thick slice bread, 15g butter, 1 garlic clove, 1/2 tsp each chilli flakes and smoked paprika, 200g tinned white beans (drained), 150g tinned tomatoes, 1 egg, salt, pepper, 1 tsp lemon juice or vinegar, grated hard cheese (optional).
 1. Toast bread dry in a hot pan, 1 min a side. Rub with cut garlic; set aside.
 2. Same pan, medium heat: foam the butter, add sliced garlic, chilli, paprika — 30 seconds, until it smells like dinner, not midnight.
